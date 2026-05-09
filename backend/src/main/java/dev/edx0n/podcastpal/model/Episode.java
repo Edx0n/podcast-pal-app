@@ -1,0 +1,1 @@
+package dev.edx0n.podcastpal.model; public record Episode(String id, String title, int durationMinutes, int progressMinutes, boolean starred) {}

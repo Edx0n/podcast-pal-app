@@ -1,0 +1,1 @@
+export interface Episode { id: string; podcastId: string; title: string; durationMinutes: number; progressMinutes: number; isListened: boolean; starredClips: { timestamp: string; note: string }[]; } export interface Podcast { id: string; title: string; author: string; isSubscribed: boolean; episodes: Episode[]; }
